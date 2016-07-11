@@ -1,6 +1,6 @@
 # Introduction
 
-Data that is to be loaded in geonode can be downloaded in various forms and from various source. [World Pop](http://www.worldpop.org.uk/) provides population data which can be utilised in geonode.
+Data that is to be ingested into geonode can be downloaded from  [World Pop](http://www.worldpop.org.uk/). Other sources are also available and will be described separately on this page.
 
 ## Downloading data
 
@@ -31,11 +31,12 @@ Using the geoserver  [REST API](http://docs.geoserver.org/stable/en/user/rest/ap
 The raster layer becomes visible in geonode.
 
 ## Downloading Population data using API
-Following work that was already done by Samweli there exists an API in which you can download population data. The API documentation and source code can be viewed at [World Pop Api](https://github.com/codeforresilience/worldpop-api)
+
+An API was developed by Samweli to download world pop data through inasafe. The API documentation and source code can be viewed at [World Pop Api](https://github.com/codeforresilience/worldpop-api)
 
 The API utilised can also be used to download population data in QGIS under inasafe.
 
-If you are using a clone of inasafe then you can add a remote of Samweli inasafe branch and checkout his world pop download tree.
+If you are using a clone of inasafe then you can add a remote of  [Inasafe world pop intergration](https://github.com/Samweli/inasafe/tree/worldpop_integration)  and checkout the worldpop_integration branch .
 
 *  Clone the inasafe git repo in qgis plugins directory by doing: `git clone git@github.com:Samweli/inasafe.git` and then `git checkout worldpop_integration`
 
@@ -46,6 +47,10 @@ If you are using a clone of inasafe then you can add a remote of Samweli inasafe
 * A new icon appears on inasafe which allows downloading population data. 
 
  ![Population downloader](https://s31.postimg.org/kgjlsmrp7/pop_d.png)
+
+* The API only downloads vector outputs and these can be utilized within inasafe. There is need to extend the API to download raster population so that all impact functions can be utilized.
+
+* The tool works by choosing a rectangular area and then download population on that area so there is need to extend the tool to work with irregular shapes example political boundaries.
  
 
   
